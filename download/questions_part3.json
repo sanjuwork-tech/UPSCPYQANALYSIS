@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The image provided does not contain any UPSC Prelims 2021 questions. It is a webpage error message indicating that the site cannot be reached, with details about a DNS probe failure and a reload button. There are no visible questions, options, or answers related to the UPSC Prelims 2021 exam in the image. Therefore, no questions can be extracted from this image.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1771992368,
+  "id": "20260225120604ed08fc2053af4791",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260225120604ed08fc2053af4791",
+  "usage": {
+    "completion_tokens": 81,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1676,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1757
+  }
+}
